@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://firsss.github.io/sitemap.xml
+Sitemap: https://firsss.github.io/happ-guide-ru/sitemap.xml
+Sitemap: https://firsss.github.io/incy-guide-ru/sitemap.xml
